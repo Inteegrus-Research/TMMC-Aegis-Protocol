@@ -1,0 +1,12 @@
+# binaries
+solution
+solution_debug
+sol_san
+
+# logs
+*.log
+*.csv
+
+# editor
+*.swp
+.DS_Store
